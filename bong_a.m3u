@@ -1,48 +1,27 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OzMivUfM-nPZTIbUt.png" group-title="Giờ Vàng TV" , 🟢 00:05 29/11 🏉 Michigan Wolverines vs Ohio State Buckeyes (Riko) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1795843567_hd/1795843567_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://www.wwe.com/f/styles/wwe_16_9_xl/public/2026/08/20260812_RoadToSurvivorSeries_Announcement_1920x1080.jpg" group-title="Giờ Vàng TV" , 🟢 06:00 29/11 🥊🥋 WWE Survivor Series: vs WarGames 2026 (Cầy) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795678804_hd/1795678804_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/real-madrid.png" group-title="Giờ Vàng TV" , 🟢 03:00 29/11 ⚽ Real Madrid vs Alaves (Mason) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1795842397_hd/1795842397_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png" group-title="Giờ Vàng TV" , 🟢 08:00 29/11 🏀 Milwaukee Bucks vs Oklahoma City Thunder (Nem) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795879189_hd/1795879189_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/estudiantes-la-plata.png" group-title="Giờ Vàng TV" , 🟢 04:00 29/11 ⚽ Estudiantes La Plata vs Palmeiras (Ngọng) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1795842422_hd/1795842422_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png" group-title="Giờ Vàng TV" , 🟢 08:00 29/11 🏀 Chicago Bulls vs Indiana Pacers (Ben) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795879216_hd/1795879216_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png" group-title="Giờ Vàng TV" , 🟢 05:00 29/11 🏀 Washington Wizards vs Orlando Magic (Nem) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1795842986_hd/1795842986_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/los-angeles-fc.png" group-title="Giờ Vàng TV" , 🟢 08:30 29/11 ⚽ Los Angeles FC vs St. Louis City (Trĩ) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795878992_hd/1795878992_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png" group-title="Giờ Vàng TV" , 06:00 29/11 🏀 Charlotte Hornets vs Brooklyn Nets (blv-diec) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png" group-title="Giờ Vàng TV" , 🟢 08:30 29/11 🏀 Houston Rockets vs Philadelphia 76ers (Điếc) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795879236_hd/1795879236_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.wwe.com/f/styles/wwe_16_9_xl/public/2026/08/20260812_RoadToSurvivorSeries_Announcement_1920x1080.jpg" group-title="Giờ Vàng TV" , 06:00 29/11 🥊🥋 WWE Survivor Series: vs WarGames 2026 (blv-cay) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-cincinnati.png" group-title="Giờ Vàng TV" , 06:30 29/11 ⚽ FC Cincinnati vs Nashville SC (blv Mù) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/botafogo-rj.png" group-title="Giờ Vàng TV" , 07:00 29/11 ⚽ Botafogo (RJ) vs Bahia(BA) (blvhau) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png" group-title="Giờ Vàng TV" , 08:00 29/11 🏀 Milwaukee Bucks vs Oklahoma City Thunder (blv-nem) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png" group-title="Giờ Vàng TV" , 08:00 29/11 🏀 Chicago Bulls vs Indiana Pacers (blv-ben) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/los-angeles-fc.png" group-title="Giờ Vàng TV" , 08:30 29/11 ⚽ Los Angeles FC vs St. Louis City (blv-tri) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png" group-title="Giờ Vàng TV" , 08:30 29/11 🏀 Houston Rockets vs Philadelphia 76ers (blv-diec) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/portland-timbers.png" group-title="Giờ Vàng TV" , 10:30 29/11 ⚽ Portland Timbers vs FC Dallas (blvhau) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/4Mqb9BEa-jgOmDmeJ.png" group-title="Giờ Vàng TV" , 11:05 29/11 🏐 Ageo Nữ vs Gunma Greenwings Nữ (blv-tri) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/portland-timbers.png" group-title="Giờ Vàng TV" , 🟡 10:30 29/11 ⚽ Portland Timbers vs FC Dallas (blvhau) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/japan-w.png" group-title="Giờ Vàng TV" , 11:55 29/11 ⚽ Nữ Nhật Bản vs Nữ Brazil (blv Mù) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/yokohama-marinos.png" group-title="Giờ Vàng TV" , 12:00 29/11 ⚽ Yokohama F Marinos vs FC Tokyo (blv-tri) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/96160a8149d100c6cb317cf2c52ca4f8.jpg" group-title="Giờ Vàng TV" , 12:00 29/11 🏀 Fiji vs Indonesia (blv-ngu) [hls]
@@ -76,5 +55,44 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/thanh-hoa.png" group-title="Giờ Vàng TV" , 17:00 29/11 ⚽ Thanh Hóa vs Bình Phước (blv-ty) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/ecf6ce9d65754769fe2e08a2c00142a0.gif" group-title="Giờ Vàng TV" , 18:00 29/11 🏀 Mongolia vs Malaysia (blv-ngu) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/hai-phong.png" group-title="Giờ Vàng TV" , 18:00 29/11 ⚽ Hải Phòng vs Thể Công Viettel (daucaumu) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/udinese.png" group-title="Giờ Vàng TV" , 18:30 29/11 ⚽ Udinese vs Fiorentina (blv-mason) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/everton.png" group-title="Giờ Vàng TV" , 19:00 29/11 ⚽ Everton vs Liverpool (daucauliver) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e43e71c4c323cd8cbfa066024d17bef0.jpg" group-title="Giờ Vàng TV" , 19:00 29/11 🏀 Jordan vs Australia (blv-cay) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/swansea-city.png" group-title="Giờ Vàng TV" , 19:00 29/11 ⚽ Swansea City vs Cardiff City (blv Mù) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/valencia.png" group-title="Giờ Vàng TV" , 20:00 29/11 ⚽ Valencia vs Osasuna (blv-beo) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sassuolo.png" group-title="Giờ Vàng TV" , 21:00 29/11 ⚽ US Sassuolo Calcio vs Napoli (daucaumu) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/crystal-palace.png" group-title="Giờ Vàng TV" , 21:05 29/11 ⚽ Crystal Palace vs Hull City (blvhau) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sunderland-afc.png" group-title="Giờ Vàng TV" , 21:05 29/11 ⚽ Sunderland vs Tottenham Hotspur (blv-leo) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fulham.png" group-title="Giờ Vàng TV" , 21:05 29/11 ⚽ Fulham vs AFC Bournemouth (riko) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/brighton-hove-albion.png" group-title="Giờ Vàng TV" , 21:05 29/11 ⚽ Brighton   Hove Albion vs Newcastle United (blv Mù) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sc-freiburg.png" group-title="Giờ Vàng TV" , 21:30 29/11 ⚽ SC Freiburg vs RB Leipzig (blv-tri) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
