@@ -1,38 +1,77 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png" group-title="Giờ Vàng TV" , 🟢 07:00 01/12 🏀 Charlotte Hornets vs Washington Wizards (Cầy) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1795972436_hd/1795972436_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaWaIyxG_EIe7F0FDQgl5G3l3a7L2PVKk3ESX4ksyurA&s=10" group-title="Giờ Vàng TV" , 🟢 13:00 01/12 🎮 PGL Major Stage 2 vs Swiss Round 5 (Mickey) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795972743_hd/1795972743_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png" group-title="Giờ Vàng TV" , 🟢 07:00 01/12 🏀 Detroit Pistons vs Denver Nuggets (Cận) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1796082540_hd/1796082540_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png" group-title="Giờ Vàng TV" , 🟢 17:00 01/12 🏐 Hungkuk Nữ vs Hyundai E&C Hillstate Nữ (Chồn) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1796098021_hd/1796098021_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png" group-title="Giờ Vàng TV" , 🟡 07:30 01/12 🏀 Brooklyn Nets vs Oklahoma City Thunder (blv-nem) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/beijing-guoan.png" group-title="Giờ Vàng TV" , 🟢 19:15 01/12 ⚽ Beijing Guoan vs Ratchaburi FC (Súp) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795975907_hd/1795975907_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/buriram-united.png" group-title="Giờ Vàng TV" , 🟢 19:15 01/12 ⚽ Buriram United vs Kyoto Sanga (Tỵ) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795975947_hd/1795975947_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/johor-darul-takzim.png" group-title="Giờ Vàng TV" , 🟢 19:15 01/12 ⚽ Johor Darul Takzim vs Daejeon Citizen (Chồn) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1796097771_hd/1796097771_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/australia-u17.png" group-title="Giờ Vàng TV" , 🟢 19:30 01/12 ⚽ Australia U17 vs Senegal U17 (Ngu) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795975639_hd/1795975639_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/mali-u17.png" group-title="Giờ Vàng TV" , 🟢 19:30 01/12 ⚽ Mali U17 vs Dominican Republic U17 (Hấu) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1796097922_hd/1796097922_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/south-korea-u17.png" group-title="Giờ Vàng TV" , 🟢 20:00 01/12 ⚽ Hàn Quốc U17 vs Nhật Bản U17 (Cận) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1795977809_hd/1795977809_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/srbija-cgora-u17.png" group-title="Giờ Vàng TV" , 🟢 20:30 01/12 ⚽ Serbia U17 vs China U17 (Fin) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1796124798_hd/1796124798_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/greece-u17.png" group-title="Giờ Vàng TV" , 21:30 01/12 ⚽ Greece U17 vs Ecuador U17 (blv-beo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png" group-title="Giờ Vàng TV" , 🟡 07:30 01/12 🏀 Houston Rockets vs Los Angeles Lakers (blv-vit) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/egypt-u17.png" group-title="Giờ Vàng TV" , 22:00 01/12 ⚽ Egypt U17 vs Colombia U17 (blv-ty) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/0ae1b26dafd6ba3ff82f91d19b235038.png" group-title="Giờ Vàng TV" , 08:00 01/12 🏀 Dallas Mavericks vs Boston Celtics (blv-leo) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/venezuela-u17.png" group-title="Giờ Vàng TV" , 22:30 01/12 ⚽ U17 Venezuela vs Algeria U17 (blvteo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png" group-title="Giờ Vàng TV" , 08:00 01/12 🏀 Milwaukee Bucks vs San Antonio Spurs (blv-ben) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/holstein-kiel.png" group-title="Giờ Vàng TV" , 00:00 02/12 ⚽ Holstein Kiel vs Koln (blv-sup) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CXMe1uLygmmxPU3PNKga7g_96x96.png" group-title="Giờ Vàng TV" , 08:15 01/12 🏉 Carolina Panthers vs Tampa Bay Buccaneers (riko) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/vfb-stuttgart.png" group-title="Giờ Vàng TV" , 00:00 02/12 ⚽ VfB Stuttgart vs Dynamo Dresden (blv-ngong) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png" group-title="Giờ Vàng TV" , 10:00 01/12 🏀 Sacramento Kings vs New Orleans Pelicans (blv-vit) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bayern-munchen.png" group-title="Giờ Vàng TV" , 02:45 02/12 ⚽ Bayern Munich vs Hertha BSC Berlin (blv-beo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaWaIyxG_EIe7F0FDQgl5G3l3a7L2PVKk3ESX4ksyurA&s=10" group-title="Giờ Vàng TV" , 13:00 01/12 🎮 PGL Major Stage 2 vs Swiss Round 5 (mickey) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/borussia-monchengladbach.png" group-title="Giờ Vàng TV" , 02:45 02/12 ⚽ Monchengladbach vs Darmstadt (blvteo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/huda-hue.png" group-title="Giờ Vàng TV" , 15:30 01/12 ⚽ Huế FC vs PVF-CAND (blv-ty) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/coventry-city.png" group-title="Giờ Vàng TV" , 03:00 02/12 ⚽ Coventry vs Ipswich (blv-leo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/dong-tam-long-an.png" group-title="Giờ Vàng TV" , 15:30 01/12 ⚽ Đồng Tâm Long An vs Lâm Đồng FC (blvhau) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/inter-milan.png" group-title="Giờ Vàng TV" , 03:00 02/12 ⚽ Inter Milan vs Genoa (blv-ngong) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/kashiwa-reysol.png" group-title="Giờ Vàng TV" , 17:00 01/12 ⚽ Kashiwa Reysol vs Công An Hà Nội (blv-can) [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/2oS5cucM-2uWpT1r1.png" group-title="Giờ Vàng TV" , 07:00 02/12 ⚽ Portmore United vs Mount Pleasant Academy (daucaumu) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d4d48671e1b8c3830897ac4f6604ea9a.png" group-title="Giờ Vàng TV" , 07:00 02/12 🏀 Cleveland Cavaliers vs Indiana Pacers (blv-leo) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png" group-title="Giờ Vàng TV" , 07:00 02/12 🏀 Philadelphia 76ers vs Memphis Grizzlies (blv-can) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png" group-title="Giờ Vàng TV" , 07:30 02/12 🏀 Miami Heat vs Atlanta Hawks (blv-ben) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png" group-title="Giờ Vàng TV" , 08:00 02/12 🏀 Chicago Bulls vs New York Knicks (blv-cay) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/america-de-cali.png" group-title="Giờ Vàng TV" , 08:30 02/12 ⚽ America de Cali vs Millonarios (blvhau) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png" group-title="Giờ Vàng TV" , 08:30 02/12 🏀 Houston Rockets vs Toronto Raptors (blv-vit) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
