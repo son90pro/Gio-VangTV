@@ -1,32 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3a8c9a8a304f078913c60b52698ab585.png" group-title="Bóng đá" , 🟢 07:00 18/12 🏀 Indiana Pacers vs Portland Trail Blazers (Chồn) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797492818_hd/1797492818_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png" group-title="Bóng đá" , 🟢 07:00 18/12 🏀 Philadelphia 76ers vs Dallas Mavericks (Ben) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797513326_hd/1797513326_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.pokermedia.com.au/wp-content/uploads/2023/12/WPT-678x381.jpg" group-title="Bóng đá" , 🟢 07:00 18/12 🎮 WPT World Championship Main Event Day vs WPT World Championship Main Event Day (Ngu) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797494089_hd/1797494089_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/zNemh2Xg-hQU6HNTr.png" group-title="Bóng đá" , 🟢 08:00 18/12 🏉 Dallas Stars vs Edmonton Oilers (Cận) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797493997_hd/1797493997_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/CMor3wZg-fsiWdyRa.png" group-title="Bóng đá" , 🟢 08:15 18/12 🏉 San Francisco 49ers vs Los Angeles Chargers (Riko) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797493798_hd/1797493798_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png" group-title="Bóng đá" , 🟡 09:00 18/12 🏀 Denver Nuggets vs Atlanta Hawks (blv-vit) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jo2tZcXg-Ea3nasx0.png" group-title="Bóng đá" , 🟡 09:00 18/12 🏉 Carolina Hurricanes vs Utah Mammoth (blvfin) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/zTOd6hhl-rVFHFaI9.png" group-title="Bóng đá" , 10:05 18/12 ⚽ Empire Strykers vs Utica City FC (blv-tri) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7778a93083d2fa50e4cb4e128f07cf5f.png" group-title="Bóng đá" , 13:30 18/12 🏀 New Zealand Breakers vs Tasmania JackJumpers (blv-vit) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/lam-dong.png" group-title="Bóng đá" , 15:30 18/12 ⚽ Lâm Đồng FC vs Thai Nguyen (blv-ty) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
@@ -42,10 +15,28 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/dong-thap.png" group-title="Bóng đá" , 17:00 18/12 ⚽ Cao Su Đồng Tháp vs PVF-CAND (blvhau) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/77da210054627a8fde62b8e6d76f3d74.png" group-title="Bóng đá" , 17:00 18/12 🏀 Seoul Samsung Thunders vs Goyang Orions (blv-can) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/binh-dinh.png" group-title="Bóng đá" , 18:00 18/12 ⚽ Bình Định vs Xuan Thien Phu Tho (blv-ty) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/2F0WBBhD-MoGhGHca.png" group-title="Bóng đá" , 18:30 18/12 🥊🥋 ONE Friday Fights 183 vs The Inner Circle 43 (blv-diec) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/2b1276c6b68b581bd3023f5f11bb6f44.png" group-title="Bóng đá" , 18:35 18/12 🏀 Shanxi Loongs Fenjiu vs Jilin Northeast Tigers (mickey) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png" group-title="Bóng đá" , 18:35 18/12 🏀 Suzhou Dragons Kentier vs Liaoning Flying Leopards (blv-mason) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/5e5e6dd519553b0782b6ad7cda315e98.png" group-title="Bóng đá" , 18:35 18/12 🏀 Shandong Hi-Speed Kirin vs Guangzhou Loong Lions (blv-ben) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png" group-title="Bóng đá" , 18:35 18/12 🏀 NanJing Monkey Kings vs Shanghai Jiushi Sharks (blv-cay) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG" group-title="Bóng đá" , 18:35 18/12 🏀 Tianjin Pioneers vs Beijing Shougang Ducks (blv-ngu) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bali-united.png" group-title="Bóng đá" , 19:00 18/12 ⚽ Bali United FC vs PSIM Yogyakarta (blvhau) [hls]
@@ -58,5 +49,20 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-khaleej.png" group-title="Bóng đá" , 20:00 18/12 ⚽ Al Khaleej Club vs Al-Draih (blvteo) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-taawoun.png" group-title="Bóng đá" , 21:45 18/12 ⚽ Al-Taawon vs Al-Faisaly Harmah (blv-ty) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/kasimpasa.png" group-title="Bóng đá" , 00:00 19/12 ⚽ Kasimpasa vs Fenerbahce (blv-ben) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/frosinone.png" group-title="Bóng đá" , 00:30 19/12 ⚽ Frosinone vs Lazio (blv-ngong) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/IgNPy6Br-rFH1svz2.png" group-title="Bóng đá" , 01:00 19/12 🎮 Chicago Blackhawks vs Ottawa Senators (blvfin) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bayern-munchen.png" group-title="Bóng đá" , 02:30 19/12 ⚽ Bayern Munich vs Werder Bremen (blv-sup) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
