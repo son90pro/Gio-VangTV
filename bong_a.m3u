@@ -1,24 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/frosinone.png" group-title="Giờ Vàng TV" , 🟢 00:30 19/12 ⚽ Frosinone vs Lazio (Ngọng) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797541772_hd/1797541772_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/IgNPy6Br-rFH1svz2.png" group-title="Giờ Vàng TV" , 🟢 01:00 19/12 🎮 Chicago Blackhawks vs Ottawa Senators (Fin) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797542182_hd/1797542182_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bayern-munchen.png" group-title="Giờ Vàng TV" , 🟢 02:30 19/12 ⚽ Bayern Munich vs Werder Bremen (Súp) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797541792_hd/1797541792_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/lecce.png" group-title="Giờ Vàng TV" , 🟡 02:45 19/12 ⚽ Lecce vs Inter Milan (blv-ngong) [hls]
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png" group-title="Giờ Vàng TV" , 🟡 07:00 19/12 🏀 Washington Wizards vs New York Knicks (blv-can) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png" group-title="Giờ Vàng TV" , 07:00 19/12 🏀 Washington Wizards vs New York Knicks (blv-can) [hls]
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png" group-title="Giờ Vàng TV" , 🟡 07:00 19/12 🏀 Charlotte Hornets vs Oklahoma City Thunder (blv-cay) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png" group-title="Giờ Vàng TV" , 07:00 19/12 🏀 Charlotte Hornets vs Oklahoma City Thunder (blv-cay) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png" group-title="Giờ Vàng TV" , 07:00 19/12 🏀 Toronto Raptors vs Golden State Warriors (blv-nem) [hls]
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png" group-title="Giờ Vàng TV" , 🟡 07:00 19/12 🏀 Toronto Raptors vs Golden State Warriors (blv-nem) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png" group-title="Giờ Vàng TV" , 07:30 19/12 🏀 Brooklyn Nets vs Orlando Magic (blv-ngu) [hls]
