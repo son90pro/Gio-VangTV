@@ -1,39 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://liquipedia.net/commons/images/thumb/b/bc/We_Love_Gaming_2021_allmode.png/600px-We_Love_Gaming_2021_allmode.png" group-title="Giờ Vàng TV" , 🟢 23:00 19/12 🎮 WLG vs TP (Cú) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797542402_hd/1797542402_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png" group-title="Giờ Vàng TV" , 🟢 05:00 20/12 🏉 Seattle Seahawks vs Philadelphia Eagles (Fin) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797542745_hd/1797542745_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png" group-title="Giờ Vàng TV" , 🟢 23:55 19/12 🏉 Iowa Hawkeyes vs Tennessee Volunteers (Riko) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797542620_hd/1797542620_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/osasuna.png" group-title="Giờ Vàng TV" , 🟢 00:30 20/12 ⚽ Osasuna vs Villarreal (Bee) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797541888_hd/1797541888_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/liverpool.png" group-title="Giờ Vàng TV" , 🟢 00:30 20/12 ⚽ Liverpool vs Tottenham Hotspur (Đầu cầu cò: Thìn + Tỵ) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797541914_hd/1797541914_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/rb-leipzig.png" group-title="Giờ Vàng TV" , 🟢 00:30 20/12 ⚽ RB Leipzig vs Borussia Dortmund (Súp) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797541931_hd/1797541931_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/alverca.png" group-title="Giờ Vàng TV" , 🟢 01:00 20/12 ⚽ Alverca vs Gil Vicente (Mù) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797541953_hd/1797541953_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/as-roma.png" group-title="Giờ Vàng TV" , 🟢 02:45 20/12 ⚽ AS Roma vs Juventus (Ngọng) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797541975_hd/1797541975_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-barcelona.png" group-title="Giờ Vàng TV" , 🟡 03:00 20/12 ⚽ Barcelona vs Real Sociedad (blv-nem) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fc-arouca.png" group-title="Giờ Vàng TV" , 03:30 20/12 ⚽ FC Arouca vs Casa Pia AC (blv Mù) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/G2Ms1Whl-4WvEtp78.png" group-title="Giờ Vàng TV" , 03:30 20/12 🏉 Boise State Broncos vs Texas Longhorns (riko) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png" group-title="Giờ Vàng TV" , 05:00 20/12 🏉 Seattle Seahawks vs Philadelphia Eagles (blvfin) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png" group-title="Giờ Vàng TV" , 06:00 20/12 🏀 Charlotte Hornets vs Portland Trail Blazers (blv-nem) [hls]
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png" group-title="Giờ Vàng TV" , 🟡 06:00 20/12 🏀 Charlotte Hornets vs Portland Trail Blazers (blv-nem) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/57bd383cc8c9b3d4f92a5d1c371e38e9.png" group-title="Giờ Vàng TV" , 07:00 20/12 🏀 Atlanta Hawks vs Orlando Magic (blv-vit) [hls]
@@ -85,5 +55,20 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/MZyANfYg-f5cCdGda.png" group-title="Giờ Vàng TV" , 14:00 20/12 ⚽ Rangers vs Wofoo Tai Po (blv-tri) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/5b0e513f868dee6a403d7d5dfc3628b3.png" group-title="Giờ Vàng TV" , 14:30 20/12 🏀 Goyang Orions vs Seoul SK Knights (blv-nem) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/77da210054627a8fde62b8e6d76f3d74.png" group-title="Giờ Vàng TV" , 14:30 20/12 🏀 Seoul Samsung Thunders vs Busan KTF Magicwings (blv-diec) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/QZwU9WXg-6yepIGfB.png" group-title="Giờ Vàng TV" , 15:30 20/12 ⚽ Hong Kong vs Kitchee (blvhau) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/kuching-fa.png" group-title="Giờ Vàng TV" , 15:45 20/12 ⚽ Kuching FA vs Selangor PB (blvteo) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png" group-title="Giờ Vàng TV" , 17:00 20/12 🏐 Besiktas Nữ vs Vakifbank Nữ (blv-diec) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
