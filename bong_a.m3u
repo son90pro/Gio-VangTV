@@ -1,84 +1,39 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/rayo-vallecano.png" group-title="Giờ Vàng TV" , 🟢 20:00 20/12 ⚽ Rayo Vallecano vs Malaga (Trĩ) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797689965_hd/1797689965_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/KPnQQv6PNQxcHPlpi4rC-g_96x96.png" group-title="Giờ Vàng TV" , 🟢 22:45 20/12 ⚽ GA Eagles vs Ajax (Fin) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797690340_hd/1797690340_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/36g41WN3WdjCRsSFiurazw_96x96.png" group-title="Giờ Vàng TV" , 🟢 20:30 20/12 ⚽ Feyenoord vs Twente (Hứa) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797689986_hd/1797689986_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arsenal.png" group-title="Giờ Vàng TV" , 🟢 23:30 20/12 ⚽ Arsenal vs Manchester United (Off Fan MU: Hấu) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750122_hd/1797750122_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNP8AYLkvZ_Yqovymfblv8E9UZmqSnQi0vaH_rRYNdcw&s" group-title="Giờ Vàng TV" , 🟢 21:00 20/12 🎮 Grand Final vs Grand Final (Mickey) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797692107_hd/1797692107_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arsenal.png" group-title="Giờ Vàng TV" , 🟢 23:30 20/12 ⚽ Arsenal vs Manchester United (Anti Mân Đàn: Chồn) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750135_hd/1797750135_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/brighton-hove-albion.png" group-title="Giờ Vàng TV" , 🟢 21:00 20/12 ⚽ Brighton   Hove Albion vs Ipswich (Mù) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797690082_hd/1797690082_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arsenal.png" group-title="Giờ Vàng TV" , 🟢 23:30 20/12 ⚽ Arsenal vs Manchester United (Fan Arsenal: Ngọng + Cận) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750149_hd/1797750149_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/nottingham-forest.png" group-title="Giờ Vàng TV" , 🟢 21:00 20/12 ⚽ Nottingham Forest vs Everton (Tỵ) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797690113_hd/1797690113_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/union-berlin.png" group-title="Giờ Vàng TV" , 🟢 23:30 20/12 ⚽ Union Berlin vs Hoffenheim (Tèo) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750268_hd/1797750268_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sunderland-afc.png" group-title="Giờ Vàng TV" , 🟢 21:00 20/12 ⚽ Sunderland vs Crystal Palace (Chồn) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797771067_hd/1797771067_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/genoa.png" group-title="Giờ Vàng TV" , 🟢 00:00 21/12 ⚽ Genoa vs Udinese (Tỵ) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750359_hd/1797750359_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/venezia.png" group-title="Giờ Vàng TV" , 🟢 21:00 20/12 ⚽ Venezia F.C. vs Monza (Hấu) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797690188_hd/1797690188_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/getafe.png" group-title="Giờ Vàng TV" , 🟢 00:30 21/12 ⚽ Getafe vs Levante (Mù) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750444_hd/1797750444_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/torino.png" group-title="Giờ Vàng TV" , 🟢 21:00 20/12 ⚽ Torino vs Cagliari (Tèo) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797690221_hd/1797690221_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/alaves.png" group-title="Giờ Vàng TV" , 🟢 00:30 21/12 ⚽ Alaves vs Elche (Bee) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750612_hd/1797750612_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sc-freiburg.png" group-title="Giờ Vàng TV" , 🟢 21:30 20/12 ⚽ SC Freiburg vs VfB Stuttgart (Mason) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797690242_hd/1797690242_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/aris-thessaloniki.png" group-title="Giờ Vàng TV" , 🟢 00:30 21/12 ⚽ Aris Salonica vs AEK Athens (Cầy) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750513_hd/1797750513_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png" group-title="Giờ Vàng TV" , 22:00 20/12 🏐 Eczacibasi Nữ vs Nilufer Bld. Nữ (blv-tri) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/saint-gilloise.png" group-title="Giờ Vàng TV" , 🟢 00:30 21/12 ⚽ Saint Gilloise vs Club Brugge (Mason) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797750662_hd/1797750662_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png" group-title="Giờ Vàng TV" , 22:00 20/12 🏐 Vero Volley Nữ vs Macerata Nữ (blv-sun) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/dUe4S2il-40MWbKRi.png" group-title="Giờ Vàng TV" , 🟢 01:00 21/12 🏉 Baltimore Ravens vs Pittsburgh Steelers (Riko) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797762979_hd/1797762979_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/celta-vigo.png" group-title="Giờ Vàng TV" , 22:15 20/12 ⚽ Celta Vigo vs Atletico Madrid (blv-beo) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/nacional-da-madeira.png" group-title="Giờ Vàng TV" , 22:30 20/12 ⚽ CD Nacional vs Moreirense (blv-sup) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/KPnQQv6PNQxcHPlpi4rC-g_96x96.png" group-title="Giờ Vàng TV" , 22:45 20/12 ⚽ GA Eagles vs Ajax (blvfin) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-nassr.png" group-title="Giờ Vàng TV" , 23:00 20/12 ⚽ Al-Nassr FC vs Al Kholood (blv-ben) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://storage.googleapis.com/lolscore-bf2e2.appspot.com/optimize/images/teams/138853/256_index.png" group-title="Giờ Vàng TV" , 23:00 20/12 🎮 VLR vs WLG (blvcu) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arsenal.png" group-title="Giờ Vàng TV" , 23:30 20/12 ⚽ Arsenal vs Manchester United (cay+dory) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arsenal.png" group-title="Giờ Vàng TV" , 23:30 20/12 ⚽ Arsenal vs Manchester United (vuive) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arsenal.png" group-title="Giờ Vàng TV" , 23:30 20/12 ⚽ Arsenal vs Manchester United (ngong+mu) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/union-berlin.png" group-title="Giờ Vàng TV" , 23:30 20/12 ⚽ Union Berlin vs Hoffenheim (blvteo) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/genoa.png" group-title="Giờ Vàng TV" , 00:00 21/12 ⚽ Genoa vs Udinese (blv-ty) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/getafe.png" group-title="Giờ Vàng TV" , 00:30 21/12 ⚽ Getafe vs Levante (blv Mù) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/alaves.png" group-title="Giờ Vàng TV" , 00:30 21/12 ⚽ Alaves vs Elche (blv-beo) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/aris-thessaloniki.png" group-title="Giờ Vàng TV" , 00:30 21/12 ⚽ Aris Salonica vs AEK Athens (blv-cay) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/saint-gilloise.png" group-title="Giờ Vàng TV" , 00:30 21/12 ⚽ Saint Gilloise vs Club Brugge (blv-mason) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/dUe4S2il-40MWbKRi.png" group-title="Giờ Vàng TV" , 01:00 21/12 🏉 Baltimore Ravens vs Pittsburgh Steelers (riko) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/schalke-04.png" group-title="Giờ Vàng TV" , 01:30 21/12 ⚽ Schalke 04 vs Monchengladbach (blv-ngong) [hls]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/schalke-04.png" group-title="Giờ Vàng TV" , 🟡 01:30 21/12 ⚽ Schalke 04 vs Monchengladbach (blv-ngong) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://external-preview.redd.it/winmau-world-masters-to-return-as-pdc-event-undergoes-v0-Gg-gJkfBDxf_sSXuD-Lv_3G3oxQxiIDkCqO-Sr2x-vo.jpeg?auto=webp&s=2bfbac37b348c9bbd437e75d0f0fd0604234e514" group-title="Giờ Vàng TV" , 02:15 21/12 🎮 Giải vô địch phi tiêu thế giới vs PDC 2027 (blv-nem) [hls]
