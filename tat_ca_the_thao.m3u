@@ -1,31 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgs.search.brave.com/86oaw7rkf2ZzTTcY5B1DaW6IxcmgiqeANtlAQ2L0-oc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZmxhc2hzY29y/ZS5jb20vcmVzL2lt/YWdlL2RhdGEvMHJu/bXh4ZlUtSVRxdnF5/YWMucG5n" group-title="Bóng đá" , 🟢 19:40 23/12 🎮 PDC vs PDC (Nem) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797968134_hd/1797968134_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-masry.png" group-title="Bóng đá" , 🟢 22:00 23/12 ⚽ Al Masry vs El Gounah (Tỵ) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797967613_hd/1797967613_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/ajman.png" group-title="Bóng đá" , 🟢 22:35 23/12 ⚽ Ajman Club vs Al Wasl FC (Ngu) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797967633_hd/1797967633_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-ahli-sfc.png" group-title="Bóng đá" , 🟢 23:00 23/12 ⚽ Al Ahli Jeddah vs Al-Nassr FC (Ben) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797941140_hd/1797941140_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/38e7f6ed6a1053e25c1f5d60fbf563b2.png" group-title="Bóng đá" , 🟢 23:00 23/12 🏀 Dubai vs Panathinaikos (Chồn) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1797772940_hd/1797772940_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-ANtTTL7YyZBbjxFm6uHs6mOvBkWJGRmJwtEJg6kQA&s=10" group-title="Bóng đá" , 🟢 23:00 23/12 ⚽ Al Hussein vs Shabab (Súp) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798037986_hd/1798037986_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxDhkb35G9lkwaBYdlc7DaR5qzmUW9Id9DEHOmcmAy7w&s" group-title="Bóng đá" , 00:30 24/12 ⚽ Galatasaray vs Mus Spor (blv-ngong) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="None" group-title="Bóng đá" , 01:00 24/12 ⚽ Olympiacos vs AEK Athens (blvteo) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cf2957a0cbc4d855d7204f2154e2971f.png" group-title="Bóng đá" , 01:00 24/12 🏀 Zalgiris vs Pamesa Valencia (blv-sup) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="None" group-title="Bóng đá" , 🟢 01:00 24/12 ⚽ Olympiacos vs AEK Athens (Tèo) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1797772814_hd/1797772814_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png" group-title="Bóng đá" , 07:00 24/12 🏀 Orlando Magic vs Charlotte Hornets (blv-leo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
@@ -54,7 +30,7 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png" group-title="Bóng đá" , 08:00 24/12 🏀 Milwaukee Bucks vs Minnesota Timberwolves (blv-sun) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png" group-title="Bóng đá" , 08:00 24/12 🏀 Memphis Grizzlies vs Toronto Raptors (blvhau) [hls]
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png" group-title="Bóng đá" , 08:00 24/12 🏀 Memphis Grizzlies vs Toronto Raptors (blv-mason) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png" group-title="Bóng đá" , 08:00 24/12 🏀 New Orleans Pelicans vs Oklahoma City Thunder (blv-ngu) [hls]
@@ -70,5 +46,11 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png" group-title="Bóng đá" , 10:30 24/12 🏀 Los Angeles Clippers vs Golden State Warriors (blv-nem) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/6a6d3d4063e675d1ce3e701153e3f367.png" group-title="Bóng đá" , 15:00 24/12 🏀 Adelaide 36ers vs Perth Wildcats (blv-diec) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/borneo-fc-samarinda.png" group-title="Bóng đá" , 15:30 24/12 ⚽ Borneo FC Samarinda vs Arema Malang (blv-ty) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
