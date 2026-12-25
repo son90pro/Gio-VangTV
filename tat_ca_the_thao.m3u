@@ -1,22 +1,16 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-ittifaq.png" group-title="Bóng đá" , 🟢 22:00 25/12 ⚽ Al-Ittifaq vs Al Ali CSC (Fin) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798194707_hd/1798194707_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VeFjPDwgNAreoWjnpVNqrg_96x96.png" group-title="Bóng đá" , 🟢 01:00 26/12 🏉 Green Bay Packers vs Chicago Bears (Riko) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798084944_hd/1798084944_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/shabab-al-ahli.png" group-title="Bóng đá" , 🟢 22:40 25/12 ⚽ Shabab Al Ahli vs Al Wahda (Ngọng) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798047789_hd/1798047789_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png" group-title="Bóng đá" , 🟢 02:30 26/12 🏀 Boston Celtics vs Miami Heat (Chồn) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798209511_hd/1798209511_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VeFjPDwgNAreoWjnpVNqrg_96x96.png" group-title="Bóng đá" , 01:00 26/12 🏉 Green Bay Packers vs Chicago Bears (riko) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/t-WvhVQI8fKZliuPz7RLKQ_96x96.png" group-title="Bóng đá" , 🟢 04:30 26/12 🏉 Buffalo Bills vs Denver Broncos (Riko) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798085031_hd/1798085031_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png" group-title="Bóng đá" , 02:30 26/12 🏀 Boston Celtics vs Miami Heat (blv-leo) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/t-WvhVQI8fKZliuPz7RLKQ_96x96.png" group-title="Bóng đá" , 04:30 26/12 🏉 Buffalo Bills vs Denver Broncos (riko) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png" group-title="Bóng đá" , 05:00 26/12 🏀 Los Angeles Lakers vs Philadelphia 76ers (blv-can) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png" group-title="Bóng đá" , 🟢 05:00 26/12 🏀 Los Angeles Lakers vs Philadelphia 76ers (Cận) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798084869_hd/1798084869_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e97782502546bad80da0347446a3a311.png" group-title="Bóng đá" , 08:00 26/12 🏀 Minnesota Timberwolves vs Oklahoma City Thunder (blv-cay) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
@@ -37,5 +31,23 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/nPIjMRDa-ClfDFeGt.png" group-title="Bóng đá" , 12:05 26/12 🏐 Tokyo Great Bears vs Osaka Bluteon (blv-can) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/2wkn81yB-WnWXnBkk.png" group-title="Bóng đá" , 14:00 26/12 🏐 Expressway Co Nữ vs IBK Nữ (blv-sun) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/2cf065fbe1f93fb229c981c1d88d9618.png" group-title="Bóng đá" , 14:30 26/12 🏀 Busan KTF Magicwings vs Jeonju KCC Egis (blv-cay) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b4775c62432e01185c4fd9669952b258.png" group-title="Bóng đá" , 15:30 26/12 🏀 Tasmania JackJumpers vs South East Melbourne Phoenix (blv-vit) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bali-united.png" group-title="Bóng đá" , 15:30 26/12 ⚽ Bali United FC vs Persebaya Surabaya (blv-ty) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/malut-united.png" group-title="Bóng đá" , 15:30 26/12 ⚽ Malut United vs Dewa United FC (blv-sup) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/western-sydney.png" group-title="Bóng đá" , 15:40 26/12 ⚽ Western Sydney Wanderers vs Newcastle Jets FC (blvhau) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
