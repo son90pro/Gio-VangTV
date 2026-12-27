@@ -1,48 +1,30 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/92/Start_Lublin_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Giờ Vàng TV" , 🟢 23:59 26/12 🏐 Lublin vs Zawiercie (Sún) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798300338_hd/1798300338_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/vL7ZAfhl-r7B7vgcl.png" group-title="Giờ Vàng TV" , 🟢 08:00 27/12 🏉 Columbus Blue Jackets vs Washington Capitals (Fin) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798183335_hd/1798183335_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/KI7ZD8ZA-IqzC8wpd.png" group-title="Giờ Vàng TV" , 🟢 04:30 27/12 🏉 Cincinnati Bengals vs Indianapolis Colts (Riko) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798300400_hd/1798300400_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/KbmUMPg5-tbPaYDWc.png" group-title="Giờ Vàng TV" , 🟢 08:00 27/12 🏉 Washington Commanders vs Minnesota Vikings (Riko) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798184536_hd/1798184536_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png" group-title="Giờ Vàng TV" , 🟢 05:00 27/12 🏀 Utah Jazz vs Indiana Pacers (Cận) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798300140_hd/1798300140_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/0ae1b26dafd6ba3ff82f91d19b235038.png" group-title="Giờ Vàng TV" , 🟢 08:00 27/12 🏀 Dallas Mavericks vs Phoenix Suns (Cầy) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798185486_hd/1798185486_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png" group-title="Giờ Vàng TV" , 🟢 06:00 27/12 🏀 Brooklyn Nets vs New Orleans Pelicans (Ben) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798300300_hd/1798300300_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png" group-title="Giờ Vàng TV" , 🟢 08:00 27/12 🏀 Chicago Bulls vs Detroit Pistons (Nem) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798327926_hd/1798327926_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/QgRGVYf5-bRgkdyvd.png" group-title="Giờ Vàng TV" , 🟡 07:00 27/12 🏉 Pittsburgh Penguins vs Carolina Hurricanes (blv-ngu) [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/rcaaQKFG-MucFHXDq.png" group-title="Giờ Vàng TV" , 🟢 10:00 27/12 🏉 Las Vegas Golden Knights vs San Jose Sharks (Ngu) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798184377_hd/1798184377_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png" group-title="Giờ Vàng TV" , 🟢 10:30 27/12 🏀 Los Angeles Clippers vs Memphis Grizzlies (Vịt) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798185600_hd/1798185600_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e97aa6ff62044e05b1dc126043568a18.png" group-title="Giờ Vàng TV" , 🟡 11:00 27/12 🏀 Illawarra Hawks vs New Zealand Breakers (blv-cay) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png" group-title="Giờ Vàng TV" , 🟡 07:00 27/12 🏀 Orlando Magic vs Toronto Raptors (blv-vit) [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/IT5JALxS-pxaNm0c7.png" group-title="Giờ Vàng TV" , 🟡 11:05 27/12 🏐 Toray Arrows Nữ vs Hisamitsu Springs Nữ (blv-tri) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/vL7ZAfhl-r7B7vgcl.png" group-title="Giờ Vàng TV" , 08:00 27/12 🏉 Columbus Blue Jackets vs Washington Capitals (blvfin) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/KbmUMPg5-tbPaYDWc.png" group-title="Giờ Vàng TV" , 08:00 27/12 🏉 Washington Commanders vs Minnesota Vikings (riko) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/0ae1b26dafd6ba3ff82f91d19b235038.png" group-title="Giờ Vàng TV" , 08:00 27/12 🏀 Dallas Mavericks vs Phoenix Suns (blv-cay) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png" group-title="Giờ Vàng TV" , 08:00 27/12 🏀 Chicago Bulls vs Detroit Pistons (blv-sun) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/rcaaQKFG-MucFHXDq.png" group-title="Giờ Vàng TV" , 10:00 27/12 🏉 Las Vegas Golden Knights vs San Jose Sharks (blv-ngu) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png" group-title="Giờ Vàng TV" , 10:30 27/12 🏀 Los Angeles Clippers vs Memphis Grizzlies (blv-vit) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e97aa6ff62044e05b1dc126043568a18.png" group-title="Giờ Vàng TV" , 11:00 27/12 🏀 Illawarra Hawks vs New Zealand Breakers (blv-cay) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/IT5JALxS-pxaNm0c7.png" group-title="Giờ Vàng TV" , 11:05 27/12 🏐 Toray Arrows Nữ vs Hisamitsu Springs Nữ (blv-tri) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png" group-title="Giờ Vàng TV" , 11:05 27/12 🏐 Gunma Greenwings Nữ vs NEC Red Rockets Nữ (blv-sun) [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png" group-title="Giờ Vàng TV" , 🟡 11:05 27/12 🏐 Gunma Greenwings Nữ vs NEC Red Rockets Nữ (blv-sun) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png" group-title="Giờ Vàng TV" , 12:00 27/12 🏀 Seoul SK Knights vs Ulsan Hyundai Mobis Phoebus (blv-nem) [hls]
