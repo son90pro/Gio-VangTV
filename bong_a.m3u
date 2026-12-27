@@ -1,49 +1,22 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmS0lNQN6mGGFvyBLgrFJAsafzAbWAD--HPlDMWOiaKI24H5gq-_-CUIU&s=10" group-title="Giờ Vàng TV" , 🟢 20:00 27/12 🎮 KPC LIVE S7 vs KPC LIVE S7 (Ngu) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798348841_hd/1798348841_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/2kxjPlyB-Egt2Ab2k.png" group-title="Giờ Vàng TV" , 🟢 21:30 27/12 🏐 Firenze Nữ vs Scandicci Nữ (Trĩ) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798348563_hd/1798348563_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/0EWHy9Ea-MJLVJZ3N.png" group-title="Giờ Vàng TV" , 🟢 22:30 27/12 🏀 Leyma Coruna vs Unicaja (Cận) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798348268_hd/1798348268_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-nassr.png" group-title="Giờ Vàng TV" , 🟢 23:00 27/12 ⚽ Al-Nassr FC vs Al Wasl FC (Tỵ) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798378499_hd/1798378499_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/manchester-united.png" group-title="Giờ Vàng TV" , 🟢 23:30 27/12 ⚽ Manchester United vs Nottingham Forest (Off Fan MU: Hấu) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798376996_hd/1798376996_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/manchester-united.png" group-title="Giờ Vàng TV" , 🟢 23:30 27/12 ⚽ Manchester United vs Nottingham Forest (Anti MU: Chồn) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798377008_hd/1798377008_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/manchester-united.png" group-title="Giờ Vàng TV" , 🟢 23:30 27/12 ⚽ Manchester United vs Nottingham Forest (Bee) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798377018_hd/1798377018_hd@720p.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/QujxPtf5-6Z1AkBdk.png" group-title="Giờ Vàng TV" , 🟢 23:30 27/12 🥎 Daniil Medvedev vs Lorenzo Musetti (Mù) [hls]
 https://pzhgifbkllliv.vcdn.cloud/1798378948_hd/1798378948_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/pyramids-fc.png" group-title="Giờ Vàng TV" , 🟡 01:00 28/12 ⚽ Pyramids FC vs Zamalek (blvfin) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/tO5cePjl-2DqYxEbl.png" group-title="Giờ Vàng TV" , 🟢 01:00 28/12 🥎 Alexander Zverev vs Casper Ruud (Mù) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798378439_hd/1798378439_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/tO5cePjl-2DqYxEbl.png" group-title="Giờ Vàng TV" , 🟡 01:00 28/12 🥎 Alexander Zverev vs Casper Ruud (blv Mù) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VKf35yOV-6xMtJMrQ2bGuA_96x96.png" group-title="Giờ Vàng TV" , 🟢 01:00 28/12 🏉 Arizona Cardinals vs New Orleans Saints (Riko) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798378746_hd/1798378746_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VKf35yOV-6xMtJMrQ2bGuA_96x96.png" group-title="Giờ Vàng TV" , 🟡 01:00 28/12 🏉 Arizona Cardinals vs New Orleans Saints (riko) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeNJEBp5GfaoD6oJ8dGBFwjM7jSLwoKKjh4pgea7Lg-w&s=10" group-title="Giờ Vàng TV" , 🟢 02:15 28/12 🎮 Giải vô địch phi tiêu thế giới PDC 2027 vs Round 3 Day 1 Evening (Nem) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798378588_hd/1798378588_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/crystal-palace.png" group-title="Giờ Vàng TV" , 02:00 28/12 ⚽ Crystal Palace vs Arsenal (ngong+mu) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png" group-title="Giờ Vàng TV" , 🟢 03:30 28/12 🏀 Houston Rockets vs Oklahoma City Thunder (Ben) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798378098_hd/1798378098_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/crystal-palace.png" group-title="Giờ Vàng TV" , 02:00 28/12 ⚽ Crystal Palace vs Arsenal (blv-sup) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeNJEBp5GfaoD6oJ8dGBFwjM7jSLwoKKjh4pgea7Lg-w&s=10" group-title="Giờ Vàng TV" , 02:15 28/12 🎮 Giải vô địch phi tiêu thế giới PDC 2027 vs Round 3 Day 1 Evening (blv-nem) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png" group-title="Giờ Vàng TV" , 03:30 28/12 🏀 Houston Rockets vs Oklahoma City Thunder (blv-ben) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Sc-eM0054yQ9Pv4_HmNe0Q_96x96.png" group-title="Giờ Vàng TV" , 🟢 04:25 28/12 🏉 San Francisco 49ers vs Kansas City Chiefs (Riko) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798396685_hd/1798396685_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png" group-title="Giờ Vàng TV" , 06:00 28/12 🏀 New York Knicks vs Brooklyn Nets (blv-leo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
@@ -55,5 +28,11 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png" group-title="Giờ Vàng TV" , 06:00 28/12 🏀 Miami Heat vs Charlotte Hornets (blv-diec) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sydney-fc.png" group-title="Giờ Vàng TV" , 15:00 28/12 ⚽ Sydney FC vs FC Macarthur (blv-ty) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arema-fc.png" group-title="Giờ Vàng TV" , 15:30 28/12 ⚽ Arema Malang vs Persita Tangerang (blv-tri) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 
